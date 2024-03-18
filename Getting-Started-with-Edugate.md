@@ -34,4 +34,8 @@
 
 ![Save Changes Button](https://github.com/RashadYasin/Edugate-Student-System/blob/main/SaveChanges.png)
 
+6. Confirm your Submission
+
+![Confirm Submission Page](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ConfirmSubmission.png)
+
 
