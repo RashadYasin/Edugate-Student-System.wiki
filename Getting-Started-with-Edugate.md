@@ -10,6 +10,7 @@
 ### Prerequisites
 1. You have to log in to the website using your registered student email and password.
 2. An assignment link must be uploaded by your instructor.
+3. An assignment or file to be uploaded.
 ***
 
 1. Navigate to the **course page**.
@@ -22,8 +23,8 @@
 ![Click Submission Button](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
 
 4. Upload File or Assignment.
-![Upload](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
+![Save Changes](https://github.com/RashadYasin/Edugate-Student-System/blob/main/SubmissionBtn.png)
 
-4. Save changes to submit your Assignment.
-![Save Changes](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
+5. Save changes to submit your Assignment.
+![Upload](https://github.com/RashadYasin/Edugate-Student-System/blob/main/Upload.png)
 
