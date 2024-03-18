@@ -9,8 +9,9 @@
 ## How to Submit an Assignment?
 ### Prerequisites
 1. You have to log in to the website using your registered student email and password.
-2. An assignment link must be uploaded by your instructor.
-3. An assignment or file to be uploaded.
+2. An assignment link must be uploaded to the course page by the instructor.
+3. An assignment or file to be uploaded from your desktop.
+4. Submission time must be between the Submission date specified by the instructor.
 ***
 
 1. Navigate to the **course page**.
@@ -20,11 +21,11 @@
 ![Scroll to Assignment Link](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
 
 3. Click Submission Button.
-![Click Submission Button](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
-
-4. Upload File or Assignment.
 ![Save Changes](https://github.com/RashadYasin/Edugate-Student-System/blob/main/SubmissionBtn.png)
 
-5. Save changes to submit your Assignment.
+4. Upload File or Assignment.
 ![Upload](https://github.com/RashadYasin/Edugate-Student-System/blob/main/Upload.png)
+
+5. Save changes to submit your Assignment.
+
 
