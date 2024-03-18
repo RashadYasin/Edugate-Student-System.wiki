@@ -15,18 +15,23 @@
 ***
 
 1. Navigate to the **course page**.
+
 ![Navigating to the course page](https://github.com/RashadYasin/Edugate-Student-System/blob/main/NavigateToCourse.png)
 
 2. Scroll down to the submission link.
+
 ![Scroll to Assignment Link](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
 
 3. Click Submission Button.
+
 ![Save Changes](https://github.com/RashadYasin/Edugate-Student-System/blob/main/SubmissionBtn.png)
 
 4. Upload File or Assignment.
+
 ![Upload](https://github.com/RashadYasin/Edugate-Student-System/blob/main/UploadFile.png)
 
 5. Save changes to submit your Assignment.
+
 ![Save Changes Button](https://github.com/RashadYasin/Edugate-Student-System/blob/main/SaveChanges.png)
 
 
