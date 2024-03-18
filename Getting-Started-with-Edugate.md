@@ -1,7 +1,6 @@
 # Table of Contents
-1. [What is EduGate?](#What-is-EduGate?)
-2.
-3.
+1. [What is EduGate?](#What-is-EduGate)
+2. [How to Submit an Assignment?](#How-to-Submit-an-Assignment)
 
 ## What is EduGate?
 **EduGate** is a website that connects students to their instructors based on the courses they joined in a semester. You can submit assignments, access materials raised by your instructors, and edit your profile. 
@@ -18,4 +17,13 @@
 
 2. Scroll down to the submission link.
 ![Scroll to Assignment Link](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
+
+3. Click Submission Button.
+![Click Submission Button](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
+
+4. Upload File or Assignment.
+![Upload](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
+
+4. Save changes to submit your Assignment.
+![Save Changes](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
 
