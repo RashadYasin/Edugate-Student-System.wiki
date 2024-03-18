@@ -18,7 +18,7 @@
 
 2. Scroll down to the submission link.
 <div align="center"> 
-	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+	<a href="https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollToAssignmentLink.mp4"> 
 	</a> 
 </div>
 
