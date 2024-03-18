@@ -17,5 +17,5 @@
 ![Navigating to the course page](https://github.com/RashadYasin/Edugate-Student-System/blob/main/NavigateToCourse.png)
 
 2. Scroll down to the submission link.
-![Scroll to Assignment Link](https://github.com/RashadYasin/Edugate-Student-System/blob/main/Scroll.png)
+![Scroll to Assignment Link](https://github.com/RashadYasin/Edugate-Student-System/blob/main/ScrollTo.png)
 
