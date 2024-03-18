@@ -24,7 +24,7 @@
 ![Save Changes](https://github.com/RashadYasin/Edugate-Student-System/blob/main/SubmissionBtn.png)
 
 4. Upload File or Assignment.
-![Upload](https://github.com/RashadYasin/Edugate-Student-System/blob/main/Upload.png)
+![Upload](https://github.com/RashadYasin/Edugate-Student-System/blob/main/UploadFile.png)
 
 5. Save changes to submit your Assignment.
 
